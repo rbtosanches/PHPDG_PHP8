@@ -1,0 +1,10 @@
+﻿<html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word" xmlns="http://www.w3.org/TR/REC-html40">
+        <head><xml><w:WordDocument><w:View>Print</w:View><w:Zoom>100</w:Zoom></w:WordDocument></xml>
+        <style type="text/css">
+        @page {size:8.5in 11.0in; margin:0.5in 0.31in 0.42in 0.25in;}
+        table{border-collapse:collapse;}
+        table,th,td{border: 1px solid black;}
+        th{background-color:#f1f2f3;}
+        </style>
+        </head>
+        <body><center><b></b></center><br><table><tr><th>OP</th><th>LJ</th><th>CREDOR</th><th>TPO</th><th>NRO-SER/SEQ DOC</th><th>VLR DOC</th><th>VENCTO</th><th>VLR PGT</th><th>DTA PGT</th><th>OBS</th></tr><tr><td>496735</td><td>2</td><td>ALSCO BRASIL LTDA</td><td>NF</td><td>148370-1/1</td><td>234.66</td><td>06/01/2013</td><td>237.64</td><td>07/01/2013</td><td>VALOR MAIOR PAGTO APÓS VENCTO</td></tr><tr><td>496736</td><td>2</td><td>ALSCO BRASIL LTDA</td><td>NF</td><td>148346-1/1</td><td>688.86</td><td>06/01/2013</td><td>691.84</td><td>07/01/2013</td><td>VALOR MAIOR PAGTO APÓS VENCTO</td></tr><tr><td>497279</td><td>2</td><td>TOYOTA DO BRASIL</td><td>NFE</td><td>229680-1/1</td><td>159037.11</td><td>06/01/2013</td><td>159198.04</td><td>07/01/2013</td><td>VALOR MAIOR PAGTO APÓS VENCTO</td></tr><tr><td>498349</td><td>2</td><td>TOYOTA DO BRASIL</td><td>NFE</td><td>230368-1/1</td><td>101602.66</td><td>08/01/2013</td><td>101745.71</td><td>09/01/2013</td><td>VALOR MAIOR PAGTO APÓS VENCTO</td></tr></table></body></html>
